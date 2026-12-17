@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Sara Bekhet
 
-<!--
-**SaraBekhet/SaraBekhet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Front-End Developer | Web Designer
 
-Here are some ideas to get you started:
+I'm a Front-End Developer passionate about building responsive, accessible, and user-friendly web experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy transforming ideas and designs into functional websites, with a focus on clean code, usability, and responsive layouts.
+
+### Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Bootstrap 5
+- REST APIs
+- Git & GitHub
+
+### Featured Projects
+
+Explore my selected projects and practical work through my repositories.
+
+[Portfolio Website](https://sarabekhet.github.io/) · [GitHub](https://github.com/SaraBekhet) · [LinkedIn](https://www.linkedin.com/in/sara-bekhet/)
+
+### Currently Learning
+
+- React.js
+- Modern Front-End Development
+
+### Contact
+
+Email: sarabekhet931@gmail.com
